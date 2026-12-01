@@ -1,0 +1,21 @@
+# course config files
+*.yaml
+.env
+
+# gradle
+.gradle/
+build
+
+
+# idea config
+.idea
+
+# old stages
+/Virtual Study Assistant/*
+!/Virtual Study Assistant/task/
+/Virtual Study Assistant/task/*
+!/Virtual Study Assistant/task/study_assistant.py
+!/Virtual Study Assistant/task/__init__.py
+!/Virtual Study Assistant/task/main.py
+!/Virtual Study Assistant/task/test
+!/Virtual Study Assistant/task/tests.py
